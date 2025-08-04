@@ -257,11 +257,3 @@ For ₹4,00,000 with ₹3,000/month withdrawal at 5% return:
 5. **Estate Planning**: Basic estate and inheritance planning
 6. **Investment Allocation**: Age-based portfolio recommendations
 
-## 📝 Contributing
-
-1. Fork the repository
-2. Create a feature branch
-3. Add tests for new functionality
-4. Ensure all tests pass
-5. Submit a pull request
-
